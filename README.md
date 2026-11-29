@@ -29,6 +29,7 @@ A collaborative web development project created for Centenary University's Tech 
 ## Technical Skills
 
 | Area | Technologies & Tools |
+|---|---|
 | **Programming** | JavaScript, Python, SQL, HTML, CSS |
 | **Development** | Git, GitHub, VS Code, Bootstrap |
 | **Data & Workflows** | JSON, Data Organization, Workflow Logic |
