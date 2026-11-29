@@ -1,15 +1,10 @@
 # Jacoby Stewart
-**AI Evaluator | Systems Writing | Cybersecurity**
-
----
-
-# Jacoby Stewart
 
 **AI Evaluation · Software Development · Systems Design · Cybersecurity**
 
-I am a Computer Science student, developer, and student leader interested in how technology can solve problems beyond the screen. My work explores the relationship between people, information, and the systems built to serve them.
+I am a Computer Science student, developer, and student leader focused on solving problems with technology beyond our computers. My work explores the relationship between people, information, and the systems built to serve them.
 
-I'm particularly interested in artificial intelligence, automation, cybersecurity, and developing tools that turn complex processes into something more accessible and practical.
+I dedicate my work towards artificial intelligence, automation, cybersecurity, and developing tools that turns complexity into accessibility, and practicality.
 
 ---
 
@@ -18,19 +13,16 @@ I'm particularly interested in artificial intelligence, automation, cybersecurit
 ### Intake Record Generator
 **JavaScript · HTML · CSS · JSON**
 
-A rule-based application that transforms unstructured messages into organized intake records.
+A rule-based application that organizes messages/concerns into organized records.
 
-- Detects request types and identifies missing information.
-- Assigns routing, priority levels, and human-review requirements.
-- Generates structured JSON records with timestamps and unique identifiers.
-- Maintains session history and supports copying records for further use.
+- Filters records; request types and identifies missing information (context that would be needed to completed a concern).
+- Assigns routing (concern type -> related department), priority levels, and human-review barriers.
 
 ### Digital Front Desk Dashboard
 **JavaScript · HTML · CSS · JSON**
 
 A browser-based dashboard designed to make incoming requests easier to organize, search, and review.
 
-- Displays structured records with routing and priority information.
 - Provides search and filtering for navigating requests.
 - Highlights urgent cases and records requiring human review.
 - Uses JavaScript to load and display information from JSON files.
@@ -41,7 +33,6 @@ A browser-based dashboard designed to make incoming requests easier to organize,
 A collaborative web development project created for Centenary University's Tech & Innovation Society.
 
 - Developed website content and page structure.
-- Worked with responsive layouts and Bootstrap components.
 - Collaborated through GitHub branches and shared project files.
 
 ---
@@ -100,112 +91,3 @@ Bachelor of Science in Computer Science — In Progress
 ---
 
 *Interested in building technology that does more than demonstrate possibility.*
-
-## Leadership
-
-### Centenary University
-<table>
-<tr>
-<td width="25%"><strong>Tech & Innovation Society</strong></td>
-<td width="75%">
-<em>Co-Founder & Vice President</em> -
-Co-leading the development of a student community focused on applied technical learning, collaborative projects, and hands-on growth in web development, SQL, Python, and Git.</td>
-</tr>
-</table>
-<table>
-<tr>
-<td width="25%"><strong>Omega Rho Fraternity</strong></td>
-<td width="75%">
-<em>Co-President & Step Master</em> -
-Contuning the nearly century long legacy of a brotherhood dedicated to helping and bringing together the community. While maintaining our role in Centenary Alumn relations, and by working with Centenary’s Greek organizations we create stronger events and leadership opportunities that help students feel more involved, supported, and active in campus life. Most importantly, we see to the growth and success of our brothers.
-</td>
-</tr>
-</table>
-
----
-
-## Education
-
-<table>
-<tr>
-<td width="10%" valign="middle"> <img src="images/CentLogo.svg" width="40"/> </td>
-<td width="25%"><strong>Centenary University</strong></td>
-<td width="75%">B.S. Computer Science </td>
-</tr>
-</table>  
-
----
-## Skills
-
-<table>
-<tr>
-<td width="40%" valign="top">
-  
-<strong>Data</strong>
-
-- SQL  
-- Query design  
-- Data transformation
-
-</td>
-    
-<td width="33%" valign="top">
-      
-<strong>Programming</strong>
-      
-- Python  
-- JavaScript
-- R
-      
-</td>
-    
-<td width="33%" valign="top">
-  
-<strong>Web</strong>
-
-- HTML  
-- CSS  
-
-</td>
-
-<td width="33%" valign="top">
-  
-<strong>LLM</strong>
-
-- Chatgpt  
-- Claude    
-  
-</td>
-
-<td width="33%" valign="top">
-  
-<strong>Agentic AI</strong>
-
-- Hermes  
-- Ollama  
-- AQMidas
-  
-</tr>
-</table>
-
----
-
-## Links
-
-<table>
-  <tr>
-  <td width="150"><strong>LinkedIn</strong></td>
-  <td><a href="https://www.linkedin.com/in/jacoby-l-stewart/">Jacoby Stewart</a></td></tr>
-</table>
-
----
-
-## Contact
-
-<table>
-  <tr>
-    <td width="25%"><strong>Email</strong>
-</td>
-  <td width="75%">j.lebron.stewart@gmail.com</td>
-  </tr>
-</table>
