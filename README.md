@@ -6,7 +6,6 @@ I am a student, developer, and leader focused on solving problems with technolog
 
 I dedicate my work towards artificial intelligence, automation, cybersecurity, and developing tools that turns complexity into accessibility, and practicality.
 
----
 
 ## Featured Projects
 
@@ -30,7 +29,6 @@ A collaborative web development project created for Centenary University's Tech 
 ## Technical Skills
 
 | Area | Technologies & Tools |
-|---|---|
 | **Programming** | JavaScript, Python, SQL, HTML, CSS |
 | **Development** | Git, GitHub, VS Code, Bootstrap |
 | **Data & Workflows** | JSON, Data Organization, Workflow Logic |
@@ -63,7 +61,6 @@ Continuing a nearly century-long brotherhood through service, student leadership
 - Robotics and Human-Machine Systems
 - Software and Systems Architecture
 
----
 
 ## Connect
 
