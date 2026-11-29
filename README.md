@@ -23,15 +23,6 @@ Contuning the nearly century long legacy of a brotherhood dedicated to helping a
 </td>
 </tr>
 </table>
-<table>
-<tr>
-<td width="25%"><strong>Inter Greek Council</strong></td>
-<td width="75%">
-<em>President</em> -
-Leading a Greek society responsible to preserve & represent tradition, culture, and  push campus life forward. By Working with Centenary’s Greek organizations, we bring impactful events, mentorship, leadership, and influence that greatly impacts our students life, acadmeics, and well being.
-</td>
-</tr>
-</table>
 
 ---
 
@@ -41,7 +32,7 @@ Leading a Greek society responsible to preserve & represent tradition, culture, 
 <tr>
 <td width="10%" valign="middle"> <img src="images/CentLogo.svg" width="40"/> </td>
 <td width="25%"><strong>Centenary University</strong></td>
-<td width="75%">B.S. Computer Science (Senior)</td>
+<td width="75%">B.S. Computer Science </td>
 </tr>
 </table>  
 
@@ -55,7 +46,6 @@ Leading a Greek society responsible to preserve & represent tradition, culture, 
 <strong>Data</strong>
 
 - SQL  
-- Aggregations  
 - Query design  
 - Data transformation
 
@@ -77,7 +67,6 @@ Leading a Greek society responsible to preserve & represent tradition, culture, 
 
 - HTML  
 - CSS  
-- Bootstrap
 
 </td>
 
